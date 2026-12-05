@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24326284.svg)](https://doi.org/10.5281/zenodo.24326284)
 
-This is every pre-match forecast published by the [Forepitch](https://forepitch.com/) statistical model since 28 September 2026, each paired with the final result: **6,849 matches in six sports** (football, hockey, tennis, basketball, volleyball and MMA).
+This is every pre-match forecast published by the [Forepitch](https://forepitch.com/) statistical model since 28 September 2026, each paired with the final result: **9,352 matches in six sports** (football, hockey, tennis, basketball, volleyball and MMA).
 
 Each row holds the last estimate published before kick-off. No row is removed or edited after the result is known.
 
@@ -35,16 +35,16 @@ Each row holds the last estimate published before kick-off. No row is removed or
 | `pick_hit`, `score_hit` | `1` if the most likely outcome / score happened, otherwise `0` |
 | `url` | The match page with the full forecast |
 
-## Snapshot (to 17 November 2026)
+## Snapshot (to 5 December 2026)
 
 | Sport | Matches | Most likely outcome happened |
 |---|---|---|
-| Football | 3,238 | 53.2% |
-| Hockey | 1,539 | 60.1% |
-| Tennis | 987 | 64.2% |
-| Basketball | 663 | 69.7% |
-| Volleyball | 369 | 81.3% |
-| MMA | 53 | 64.2% |
+| Football | 4,580 | 53.1% |
+| Hockey | 2,214 | 60.7% |
+| Tennis | 1,025 | 65.1% |
+| Basketball | 887 | 68.2% |
+| Volleyball | 582 | 79.4% |
+| MMA | 64 | 65.6% |
 
 ### Football against a baseline
 
@@ -52,12 +52,21 @@ The baseline uses the overall frequencies of home wins, draws and away wins, so 
 
 | Measure | Model | Baseline |
 |---|---|---|
-| Brier score (1X2) | 0.580 | 0.648 |
-| Log loss | 0.974 | 1.070 |
+| Brier score (1X2) | 0.582 | 0.646 |
+| Log loss | 0.979 | 1.067 |
 
 ### Calibration
 
-When the model gives an outcome 60–70%, it happens 67.8% of the time. When it gives 70–80%, it happens 79.0% of the time. The notebook has the full reliability diagram.
+When the model gives an outcome 60–70%, it happens 67.5% of the time. When it gives 70–80%, it happens 78.0% of the time. The notebook has the full reliability diagram.
+
+## Versions
+
+| Version | Matches up to | Rows | Notes |
+|---|---|---|---|
+| 2026-12-05 | 5 December 2026 | 9,352 | 2,503 new matches; six new competitions (AFC Champions League, CAF Champions League, CAF Confederation Cup, Coppa Italia, EFL League One and Two). One older row changed: Abbotsford Canucks – Ontario Reign (AHL, 7 Nov) now holds the estimate of 16 Oct instead of 5 Nov |
+| 2026-11-17 | 17 November 2026 | 6,849 | First release |
+
+Each version is archived on Zenodo under the same concept DOI.
 
 ## License
 

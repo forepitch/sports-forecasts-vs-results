@@ -1,117 +1,123 @@
 sport,competition,name,country,matches
-basketball,ACB,Liga ACB (Spanish basketball league),Spain,55
-basketball,ARGB,Liga Nacional de Básquet (Argentina),Argentina,66
-basketball,EUROC,EuroCup (basketball),Europe,92
-basketball,EUROL,EuroLeague (basketball),Europe,88
-basketball,LNBP,LNBP (Mexican basketball league),Mexico,50
-basketball,NBA,NBA (National Basketball Association),USA and Canada,205
-basketball,NBB,NBB (Novo Basquete Brasil),Brazil,66
-basketball,VTB,VTB United League (basketball),Russia,41
-football,ALG,Ligue Professionnelle 1,Algeria,8
-football,ARG,Argentine Liga Profesional,Argentina,90
-football,ARG2,Primera Nacional,Argentina,61
-football,ARGCUP,Copa Argentina,Argentina,2
-football,AUS,A-League Men (Australia),Australia,23
-football,AUT,Austrian Bundesliga,Austria,30
-football,BEL,Belgian Pro League,Belgium,36
-football,BELCUP,Belgian Cup,Belgium,16
-football,BLR,Belarusian Premier League,Belarus,45
-football,BRA,Brazilian Serie A,Brazil,64
-football,BRA2,Brazilian Serie B,Brazil,70
-football,BUL,First League,Bulgaria,7
-football,BUNDES,Bundesliga,Germany,45
-football,BUNDES2,2. Bundesliga,Germany,45
+basketball,ACB,Liga ACB (Spanish basketball league),Spain,64
+basketball,ARGB,Liga Nacional de Básquet (Argentina),Argentina,78
+basketball,EUROC,EuroCup (basketball),Europe,103
+basketball,EUROL,EuroLeague (basketball),Europe,120
+basketball,LNBP,LNBP (Mexican basketball league),Mexico,53
+basketball,NBA,NBA (National Basketball Association),USA and Canada,325
+basketball,NBB,NBB (Novo Basquete Brasil),Brazil,93
+basketball,VTB,VTB United League (basketball),Russia,51
+football,AFCCL,AFC Champions League,Asia,24
+football,ALG,Ligue Professionnelle 1,Algeria,27
+football,ARG,Argentine Liga Profesional,Argentina,102
+football,ARG2,Primera Nacional,Argentina,72
+football,ARGCUP,Copa Argentina,Argentina,3
+football,AUS,A-League Men (Australia),Australia,30
+football,AUT,Austrian Bundesliga,Austria,43
+football,BEL,Belgian Pro League,Belgium,54
+football,BELCUP,Belgian Cup,Belgium,18
+football,BLR,Belarusian Premier League,Belarus,62
+football,BRA,Brazilian Serie A,Brazil,103
+football,BRA2,Brazilian Serie B,Brazil,74
+football,BUL,First League,Bulgaria,20
+football,BUNDES,Bundesliga,Germany,64
+football,BUNDES2,2. Bundesliga,Germany,65
+football,CAFCC,CAF Confederation Cup,Africa,10
+football,CAFCL,CAF Champions League,Africa,9
 football,CDB,Copa do Brasil (Brazilian Cup),Brazil,4
-football,CDF,Coupe de France,France,249
-football,CDR,Copa del Rey,Spain,50
-football,CHAMP,EFL Championship,England,85
-football,CHI,Chilean Liga de Primera,Chile,32
-football,CIV,Ligue 1 (Côte d'Ivoire),Ivory Coast,12
-football,COL,Colombian Primera A (Liga BetPlay),Colombia,78
-football,CRO,HNL,Croatia,5
-football,CYP,Cypriot First Division,Cyprus,7
-football,CZE,Czech First League,Czechia,8
-football,DEN,Danish Superliga,Denmark,30
-football,DFBPOKAL,DFB-Pokal,Germany,16
-football,ECU,Ecuadorian LigaPro Serie A,Ecuador,40
+football,CDF,Coupe de France,France,295
+football,CDR,Copa del Rey,Spain,84
+football,CHAMP,EFL Championship,England,122
+football,CHI,Chilean Liga de Primera,Chile,48
+football,CIV,Ligue 1 (Côte d'Ivoire),Ivory Coast,29
+football,COL,Colombian Primera A (Liga BetPlay),Colombia,94
+football,COPPA,Coppa Italia,Italy,3
+football,CRO,HNL,Croatia,16
+football,CYP,Cypriot First Division,Cyprus,28
+football,CZE,Czech First League,Czechia,26
+football,DEN,Danish Superliga,Denmark,42
+football,DFBPOKAL,DFB-Pokal,Germany,24
+football,ECU,Ecuadorian LigaPro Serie A,Ecuador,53
+football,EFL1,EFL League One,England,40
+football,EFL2,EFL League Two,England,37
 football,EFLCUP,EFL Cup (Carabao Cup),England,8
-football,EGY,Egyptian Premier League,Egypt,30
-football,EPL,English Premier League,England,50
-football,FACUP,FA Cup,England,40
+football,EGY,Egyptian Premier League,Egypt,40
+football,EPL,English Premier League,England,80
+football,FACUP,FA Cup,England,42
 football,FRIENDLY,International Friendlies,World,10
-football,GHA,Ghana Premier League,Ghana,54
-football,GRE,Super League Greece,Greece,34
-football,HUN,NB I,Hungary,6
-football,ISR,Israeli Premier League,Israel,7
-football,JPN,J1 League (Japan),Japan,60
+football,GHA,Ghana Premier League,Ghana,63
+football,GRE,Super League Greece,Greece,48
+football,HUN,NB I,Hungary,19
+football,ISR,Israeli Premier League,Israel,21
+football,JPN,J1 League (Japan),Japan,91
 football,KAZ,Kazakhstan Premier League,Kazakhstan,34
-football,KOR,K League 1 (South Korea),South Korea,30
-football,KSA,Saudi Pro League,Saudi Arabia,41
-football,LALIGA,La Liga,Spain,50
-football,LALIGA2,Segunda Division,Spain,74
-football,LIBERT,CONMEBOL Copa Libertadores,South America,4
-football,LIGUE1,Ligue 1,France,45
-football,LIGUE2,French Ligue 2,France,45
-football,MAR,Botola Pro (Morocco),Morocco,41
-football,MEX,Liga MX (Mexico),Mexico,56
-football,MEX2,Liga de Expansion MX,Mexico,36
-football,MLS,Major League Soccer (MLS),USA and Canada,106
-football,NED,Eredivisie (Netherlands),Netherlands,45
-football,NED2,Eerste Divisie,Netherlands,17
-football,NGA,Nigeria NPFL,Nigeria,58
-football,NOR,Norwegian Eliteserien,Norway,40
-football,PAR,Paraguayan Primera Division,Paraguay,41
-football,PER,Peruvian Liga 1,Peru,59
-football,POL,Polish Ekstraklasa,Poland,46
-football,POR,Portuguese Primeira Liga,Portugal,36
-football,PORCUP,Taca de Portugal (Portuguese Cup),Portugal,27
-football,ROU,Liga I,Romania,8
-football,RPL,Russian Premier League,Russia,40
-football,RSA,South African Premiership,South Africa,16
-football,RUSCUP,Russian Cup,Russia,28
-football,SCO,Scottish Premiership,Scotland,33
-football,SERIEA,Serie A,Italy,60
-football,SERIEB,Serie B,Italy,60
-football,SRB,Serbian SuperLiga,Serbia,7
-football,SUDAM,CONMEBOL Copa Sudamericana,South America,4
-football,SUI,Swiss Super League,Switzerland,24
-football,SWE,Swedish Allsvenskan,Sweden,48
-football,TAN,Tanzania Premier League,Tanzania,35
-football,TUN,Ligue Professionnelle 1,Tunisia,4
-football,TUR,Turkish Super Lig,Turkey,45
-football,TURCUP,Turkish Cup,Turkey,35
-football,UCL,UEFA Champions League,Europe,54
-football,UECL,UEFA Conference League,Europe,54
-football,UEL,UEFA Europa League,Europe,54
-football,UKR,Ukrainian Premier League,Ukraine,36
+football,KOR,K League 1 (South Korea),South Korea,45
+football,KSA,Saudi Pro League,Saudi Arabia,58
+football,LALIGA,La Liga,Spain,73
+football,LALIGA2,Segunda Division,Spain,96
+football,LIBERT,CONMEBOL Copa Libertadores,South America,5
+football,LIGUE1,Ligue 1,France,64
+football,LIGUE2,French Ligue 2,France,60
+football,MAR,Botola Pro (Morocco),Morocco,45
+football,MEX,Liga MX (Mexico),Mexico,75
+football,MEX2,Liga de Expansion MX,Mexico,38
+football,MLS,Major League Soccer (MLS),USA and Canada,127
+football,NED,Eredivisie (Netherlands),Netherlands,64
+football,NED2,Eerste Divisie,Netherlands,39
+football,NGA,Nigeria NPFL,Nigeria,81
+football,NOR,Norwegian Eliteserien,Norway,57
+football,PAR,Paraguayan Primera Division,Paraguay,57
+football,PER,Peruvian Liga 1,Peru,65
+football,POL,Polish Ekstraklasa,Poland,66
+football,POR,Portuguese Primeira Liga,Portugal,46
+football,PORCUP,Taca de Portugal (Portuguese Cup),Portugal,43
+football,ROU,Liga I,Romania,25
+football,RPL,Russian Premier League,Russia,57
+football,RSA,South African Premiership,South Africa,24
+football,RUSCUP,Russian Cup,Russia,36
+football,SCO,Scottish Premiership,Scotland,53
+football,SERIEA,Serie A,Italy,81
+football,SERIEB,Serie B,Italy,91
+football,SRB,Serbian SuperLiga,Serbia,22
+football,SUDAM,CONMEBOL Copa Sudamericana,South America,5
+football,SUI,Swiss Super League,Switzerland,36
+football,SWE,Swedish Allsvenskan,Sweden,64
+football,TAN,Tanzania Premier League,Tanzania,49
+football,TUN,Ligue Professionnelle 1,Tunisia,17
+football,TUR,Turkish Super Lig,Turkey,64
+football,TURCUP,Turkish Cup,Turkey,63
+football,UCL,UEFA Champions League,Europe,72
+football,UECL,UEFA Conference League,Europe,72
+football,UEL,UEFA Europa League,Europe,72
+football,UKR,Ukrainian Premier League,Ukraine,53
 football,UNL,UEFA Nations League,Europe,122
-football,URU,Uruguayan Primera Division,Uruguay,42
+football,URU,Uruguayan Primera Division,Uruguay,52
 football,USOC,U.S. Open Cup (Lamar Hunt),USA,1
-football,UZB,Uzbekistan Super League,Uzbekistan,40
-hockey,AHL,AHL (American Hockey League),USA and Canada,230
-hockey,BLRH,Belarus Extraleague (hockey),Belarus,115
-hockey,CHL,Champions Hockey League (CHL),Europe,13
-hockey,CZEH,Czech Extraliga (hockey),Czechia,75
-hockey,DEL,DEL (German hockey league),Germany,73
-hockey,KAZH,Kazakhstan Hockey Championship,Kazakhstan,57
-hockey,KHL,KHL,Russia,201
-hockey,LIIGA,Liiga (Finnish hockey league),Finland,95
-hockey,NHL,NHL,USA and Canada,332
-hockey,SHL,SHL (Swedish Hockey League),Sweden,73
-hockey,SUIH,Swiss National League (hockey),Switzerland,81
-hockey,VHL,VHL (All-Russian Hockey League),Russia,194
-mma,UFC,UFC (mixed martial arts),World,53
-tennis,ATP,Tennis: ATP,World,518
-tennis,WTA,Tennis: WTA,World,469
-volleyball,VBRA,Superliga (Brazilian volleyball),Brazil,22
-volleyball,VBRAW,Superliga (Brazilian women's volleyball),Brazil,28
-volleyball,VCL,CEV Champions League (volleyball),Europe,6
-volleyball,VCLW,CEV Champions League (women's volleyball),Europe,4
-volleyball,VITA,SuperLega (Italian volleyball),Italy,27
-volleyball,VITAW,Serie A1 (Italian women's volleyball),Italy,45
-volleyball,VPOL,PlusLiga (Polish volleyball),Poland,43
-volleyball,VPOLW,Tauron Liga (Polish women's volleyball),Poland,29
-volleyball,VRUS,Russian Volleyball Super League,Russia,56
-volleyball,VRUSW,Russian Women's Volleyball Super League,Russia,37
-volleyball,VTUR,Efeler Ligi (Turkish volleyball),Turkey,31
-volleyball,VTURW,Sultanlar Ligi (Turkish women's volleyball),Turkey,41
+football,UZB,Uzbekistan Super League,Uzbekistan,64
+hockey,AHL,AHL (American Hockey League),USA and Canada,339
+hockey,BLRH,Belarus Extraleague (hockey),Belarus,154
+hockey,CHL,Champions Hockey League (CHL),Europe,20
+hockey,CZEH,Czech Extraliga (hockey),Czechia,118
+hockey,DEL,DEL (German hockey league),Germany,115
+hockey,KAZH,Kazakhstan Hockey Championship,Kazakhstan,89
+hockey,KHL,KHL,Russia,268
+hockey,LIIGA,Liiga (Finnish hockey league),Finland,149
+hockey,NHL,NHL,USA and Canada,463
+hockey,SHL,SHL (Swedish Hockey League),Sweden,109
+hockey,SUIH,Swiss National League (hockey),Switzerland,123
+hockey,VHL,VHL (All-Russian Hockey League),Russia,267
+mma,UFC,UFC (mixed martial arts),World,64
+tennis,ATP,Tennis: ATP,World,542
+tennis,WTA,Tennis: WTA,World,483
+volleyball,VBRA,Superliga (Brazilian volleyball),Brazil,41
+volleyball,VBRAW,Superliga (Brazilian women's volleyball),Brazil,46
+volleyball,VCL,CEV Champions League (volleyball),Europe,9
+volleyball,VCLW,CEV Champions League (women's volleyball),Europe,22
+volleyball,VITA,SuperLega (Italian volleyball),Italy,46
+volleyball,VITAW,Serie A1 (Italian women's volleyball),Italy,60
+volleyball,VPOL,PlusLiga (Polish volleyball),Poland,68
+volleyball,VPOLW,Tauron Liga (Polish women's volleyball),Poland,41
+volleyball,VRUS,Russian Volleyball Super League,Russia,88
+volleyball,VRUSW,Russian Women's Volleyball Super League,Russia,61
+volleyball,VTUR,Efeler Ligi (Turkish volleyball),Turkey,47
+volleyball,VTURW,Sultanlar Ligi (Turkish women's volleyball),Turkey,53
