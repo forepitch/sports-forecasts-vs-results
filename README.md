@@ -4,7 +4,7 @@
 
 This is every pre-match forecast published by the [Forepitch](https://forepitch.com/) statistical model since 28 September 2026, each paired with the final result: **9,352 matches in six sports** (football, hockey, tennis, basketball, volleyball and MMA).
 
-Each row holds the last estimate published before kick-off. No row is removed or edited after the result is known.
+Each row holds the last estimate published before kick-off. No row is removed after the result is known, and rows are not edited; the one exception so far is listed under Versions.
 
 - **Live data, updated daily:** https://forepitch.com/data/forepitch-record.csv
 - **Accuracy by sport and league:** https://forepitch.com/accuracy/
